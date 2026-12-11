@@ -39,8 +39,8 @@
 // 2. WIFI CONFIGURATION
 // ==========================================================
 
-#define WIFI_SSID       "FireWall"
-#define WIFI_PASSWORD   "PIC@12345"
+#define WIFI_SSID       ""
+#define WIFI_PASSWORD   ""
 
 // ==========================================================
 // 3. FIREBASE CONFIGURATION
@@ -51,8 +51,8 @@
 #define DATABASE_URL \
 "https://damguard-9ce2d-default-rtdb.asia-southeast1.firebasedatabase.app"
 
-#define USER_EMAIL      "shresthasneha0421@gmail.com"
-#define USER_PASSWORD   "damguard4"
+#define USER_EMAIL      ""
+#define USER_PASSWORD   ""
 
 // Firebase objects
 
